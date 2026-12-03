@@ -17,7 +17,7 @@
 
 # 🚀 About Me
 
-- 🎓 Computer Engineering student
+- 🎓 Computer Engineer
 - 💼 System Administrator @ **PloxHost**
 - ⚙️ I enjoy working with **servers, networking, backend systems, a bit of everything honestly**
 - 🐧 Linux enthusiast
